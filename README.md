@@ -599,11 +599,10 @@ Every contribution helps make this repository more valuable for the learning com
 
 ### Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-smbashadev-black?style=for-the-badge&logo=github)](https://github.com/smbashadev)
+[![GitHub](https://img.shields.io/badge/GitHub-smbasha-fsdev-black?style=for-the-badge&logo=github)](https://github.com/smbasha-fsdev)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaik%20Mahaboob%20Basha-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaikbasha-dev/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=google-chrome)](https://shaikbasha-dev.github.io/Developer-Portfolio-Project/)
 
 [![Email](https://img.shields.io/badge/Email-smbashadev%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:smbashadev@gmail.com)
 
